@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Changmin Hong · Informatics Teacher, Haksung High School</title>
+<meta name="description" content="Informatics teacher at Haksung High School in Ulsan, Korea. I build and deploy tools for classes and school work, and explain them in plain language. What sets me apart, my experience, how to adopt what I built, case studies and live demos.">
+<link rel="canonical" href="https://cmhong95.com/en/">
+<link rel="alternate" hreflang="ko" href="https://cmhong95.com/">
+<link rel="alternate" hreflang="en" href="https://cmhong95.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://cmhong95.com/en/">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://cmhong95.com/en/">
+<meta property="og:site_name" content="Changmin Hong">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:title" content="Changmin Hong · I build, deploy and explain tools for schools">
+<meta property="og:description" content="Informatics teacher at Haksung High School in Ulsan, Korea. I build, deploy and explain tools that improve classes and school work. About 500 students a year use the systems I run.">
+<meta property="og:image" content="https://cmhong95.com/og-card-en-2026-12.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Changmin Hong, Informatics Teacher at Haksung High School: informatics education for every student. I build, deploy and explain the tools to get there. About 500 students a year, 200+ schools, 119 of 120 apps.">
+<meta property="profile:first_name" content="Changmin">
+<meta property="profile:last_name" content="Hong">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Changmin Hong · Informatics Teacher, Haksung High School">
+<meta name="twitter:description" content="Informatics teacher at Haksung High School in Ulsan, Korea. I build, deploy and explain tools that improve classes and school work. About 500 students a year use the systems I run.">
+<meta name="twitter:image" content="https://cmhong95.com/og-card-en-2026-12.png">
+<link rel="icon" href="/logo.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/logo-512.png">
+<link rel="stylesheet" href="/site.css?v=39">
+<link rel="stylesheet" href="/en/career.css?v=1">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"ProfilePage","@id":"https://cmhong95.com/en/#page","url":"https://cmhong95.com/en/","name":"Changmin Hong · Informatics Teacher, Haksung High School","inLanguage":"en","dateModified":"2026-12-03T16:49:00+09:00","mainEntity":{"@id":"https://cmhong95.com/#me"},"hasPart":{"@id":"https://cmhong95.com/#systems"}},
+ {"@type":"Person","@id":"https://cmhong95.com/#me","name":"Changmin Hong","alternateName":"홍창민","url":"https://cmhong95.com/en/","image":"https://cmhong95.com/media/changmin-hong.jpg","jobTitle":"Informatics Teacher","worksFor":{"@type":"HighSchool","name":"Haksung High School","address":{"@type":"PostalAddress","addressLocality":"Ulsan","addressCountry":"KR"}},"knowsLanguage":["ko","en"],
+  "address":{"@type":"PostalAddress","addressLocality":"Ulsan","addressCountry":"KR"},
+  "award":["Korea Informatics Education Award (Minister of Education, 2023)","Minister of Science and ICT Commendation (2024)"],
+  "hasCredential":[{"@type":"EducationalOccupationalCredential","name":"Google Certified Trainer"},{"@type":"EducationalOccupationalCredential","name":"AI Master Teacher (Ministry of Education AIEDAP, 2022)"}],
+  "knowsAbout":["Platform adoption in schools","Google Workspace administration","Microsoft 365","AI governance","Teacher training","Local LLM serving","Informatics education","AI-integrated instruction","Computer vision","Physical AI","Digital transformation"],
+  "sameAs":["https://www.linkedin.com/in/infochangmin","https://github.com/InfoChangmin","https://www.youtube.com/@hongs_infoclass"]},
+ {"@type":"ItemList","@id":"https://cmhong95.com/#systems","name":"Systems I build and run","itemListElement":[
+  {"@type":"ListItem","position":1,"item":{"@type":"SoftwareApplication","name":"Sinabro AI","alternateName":"시나브로 AI","url":"https://school-ai.cmhong95.com/","applicationCategory":"EducationalApplication","operatingSystem":"Web","creator":{"@id":"https://cmhong95.com/#me"}}},
+  {"@type":"ListItem","position":2,"item":{"@type":"SoftwareApplication","name":"PixelPlaza","url":"https://conference.cmhong95.com/","applicationCategory":"EducationalApplication","operatingSystem":"Web","creator":{"@id":"https://cmhong95.com/#me"}}},
+  {"@type":"ListItem","position":3,"item":{"@type":"SoftwareApplication","name":"Data Explorer Cards","url":"https://data-cards-exam.web.app/","applicationCategory":"EducationalApplication","operatingSystem":"Web","creator":{"@id":"https://cmhong95.com/#me"}}},
+  {"@type":"ListItem","position":4,"item":{"@type":"SoftwareApplication","name":"Festival live app","url":"https://festa.cmhong95.com/","applicationCategory":"EducationalApplication","operatingSystem":"Web","creator":{"@id":"https://cmhong95.com/#me"}}},
+  {"@type":"ListItem","position":5,"item":{"@type":"SoftwareApplication","name":"Pico IDE","url":"https://pico.cmhong95.com/","applicationCategory":"EducationalApplication","operatingSystem":"Web","creator":{"@id":"https://cmhong95.com/#me"}}},
+  {"@type":"ListItem","position":6,"item":{"@type":"SoftwareApplication","name":"PyCode Racer","url":"https://ai-fundamental-e3ebd.web.app/","applicationCategory":"EducationalApplication","operatingSystem":"Web","creator":{"@id":"https://cmhong95.com/#me"}}},
+  {"@type":"ListItem","position":7,"item":{"@type":"SoftwareApplication","name":"Sinabro Judge","url":"https://judge.cmhong95.com/","applicationCategory":"EducationalApplication","operatingSystem":"Web","creator":{"@id":"https://cmhong95.com/#me"}}},
+  {"@type":"ListItem","position":8,"item":{"@type":"SoftwareApplication","name":"Sinabro Data Lab","url":"https://data.cmhong95.com/","applicationCategory":"EducationalApplication","operatingSystem":"Web","creator":{"@id":"https://cmhong95.com/#me"}}},
+  {"@type":"ListItem","position":9,"item":{"@type":"SoftwareApplication","name":"Cyber Life Game","url":"https://cyberlife.cmhong95.com/","applicationCategory":"GameApplication","operatingSystem":"Web","creator":{"@id":"https://cmhong95.com/#me"}}},
+  {"@type":"ListItem","position":10,"item":{"@type":"SoftwareApplication","name":"Teacher hackathon platform","url":"https://hackathon.cmhong95.com/","applicationCategory":"EducationalApplication","operatingSystem":"Web","creator":{"@id":"https://cmhong95.com/#me"}}}
+ ]}
+]}
+</script>
+<link rel="stylesheet" href="/reveal.css?v=96715ceb"><script src="/reveal.js?v=96715ceb" defer></script></head>
+<body class="career">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="mark" href="/en/">Changmin Hong<span class="mark-en" lang="ko">홍창민</span></a>
+  <nav aria-label="Sections">
+    <a href="#apart">Strengths</a>
+    <a href="#experience">Experience</a>
+    <a href="#adopt">Adopt</a>
+    <a href="#cases">Case studies</a>
+    <a href="#demos">Demos</a>
+    <a href="#credentials">Credentials</a>
+    <a href="#contact">Contact</a>
+    <a href="https://cmhong95.com/en/resume.html">Résumé</a>
+  </nav>
+  <a class="lang-link" href="/" hreflang="ko" lang="ko">한국어</a>
+</header>
+
+<main id="main">
+
+<section class="intro hero-en" aria-labelledby="hero-title">
+  <div class="hero-en-copy">
+    <p class="kicker">Informatics Teacher · Haksung High School, Ulsan</p>
+    <h1 id="hero-title"><span class="h1-line">Informatics education for every student.</span> <span class="h1-line h1-sub">I build, deploy and explain the tools to get there.</span></h1>
+    <ul class="hero-proof" aria-label="Proof in three numbers">
+      <li><b>≈500</b><span>students a year use the AI systems I built and run</span></li>
+      <li><b>200+</b><span>Ulsan schools on the Google Workspace I have run since 2022</span></li>
+      <li><b>119/120</b><span>apps completed in my evaluation of the AI app builder</span></li>
+    </ul>
+    <div class="cta">
+      <a class="btn primary" href="#experience">See my experience</a>
+      <a class="btn" href="https://cmhong95.com/en/resume.html">One-page résumé</a>
+      <a class="btn" href="https://cmhong95.com/">Contact</a>
+    </div>
+    <ul class="hero-en-links">
+      <li><a href="https://github.com/InfoChangmin" rel="noopener">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/infochangmin" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://www.youtube.com/@hongs_infoclass" rel="noopener">YouTube</a></li>
+      <li><a href="#adopt">How to adopt my systems</a></li>
+    </ul>
+  </div>
+  <figure class="hero-en-photo">
+    <img class="hero-en-main" src="/media/hero-deck/01.webp" srcset="/media/hero-deck/01-640.webp 640w, /media/hero-deck/01.webp 930w" sizes="(max-width:900px) 92vw, 42vw" fetchpriority="high" width="930" height="697" alt="I am working through a screen with students preparing for the Naver Connect Robotics Cup. Student faces are blurred. Photo courtesy of Haksung High School." decoding="async">
+    <img class="hero-en-face" src="/media/changmin-hong-320.webp" width="320" height="320" alt="Portrait of Changmin Hong" decoding="async">
+    <figcaption>Coaching students for a robotics competition, 2026. Student faces are blurred. Photo: Haksung High School.</figcaption>
+  </figure>
+  <div class="intro-body">
+    <p>I teach Informatics at Haksung High School in Ulsan, Korea, and work toward <mark class="hl">informatics education for every student</mark>. I build the tools classes and school offices need, deploy them so other teachers can use them, and explain them in plain language, so teaching and school work actually get better.</p>
+    <p>About 500 students a year use the AI tutor, coding tools and grader I built and keep running on school computers. Student questions are not sent to outside AI companies. I have also administered Google Workspace for 200+ schools since 2022.</p>
+    <p class="trust">Minister of Education Award 2023 · Minister of Science and ICT Commendation 2024 · Google Certified Trainer</p>
+    <p class="featured"><b>Featured in</b> <a href="https://www.yna.co.kr/view/AKR20261103168400057" rel="noopener">Yonhap News</a> (2026, two of my student teams reach the finals of an NVIDIA-sponsored robotics competition) · <a href="https://blog.google/intl/ko-kr/company-news/technology/gemini-stories-ulsangirls-high-school/" rel="noopener">Google Korea official blog</a> (2024, how my classes use Gemini) · <a href="https://digitalchosun.dizzo.com/site/data/html_dir/2024/11/11/2024111180052.html" rel="noopener">Digital Chosun</a> (2024, AI-in-education roundtable at EdTech Asia, Singapore) · <a href="https://n.news.naver.com/mnews/article/003/0012301107" rel="noopener">Newsis</a> (2024, Korea Informatics Education Award). Articles are in Korean.</p>
+  </div>
+</section>
+
+<section id="proof" aria-labelledby="proof-title">
+  <h2 id="proof-title" class="vh">Proof in numbers</h2>
+  <div class="facts">
+    <div><b>200+</b><span>schools on Google Workspace I rolled out and support (Ulsan, since 2022)</span></div>
+    <div><b>10+<small>/wk</small></b><span>support requests a week on accounts and classroom use</span></div>
+    <div><b>≈500</b><span>students a year use the AI systems I run</span></div>
+    <div><b>68 → 198</b><span>chose Informatics after my Grade 10 class (school count); about 130 changed their intended major or career path</span></div>
+  </div>
+  <p class="source">Counts come from school records and my own system logs. I have not yet counted the total number of teachers trained, so it is not listed.</p>
+</section>
+
+<section id="apart" class="block">
+  <h2><span class="num">01</span>What sets me apart</h2>
+  <p class="lead">In most schools and companies, one person teaches, another picks the tool, another runs the servers and another trains the staff. I do all four, on systems people use every week. Six things follow from that.</p>
+  <ul class="apart-grid">
+    <li><h3>I see the problem first-hand</h3><p><mark class="hl">I teach the students who use these systems</mark>. When something breaks in class, I know that day, fix it, and open it again next term.</p><p class="proof">About 500 students a year · 4.89/5 lesson satisfaction · 68 → 198 chose Informatics after my class</p></li>
+    <li><h3>I stay after the launch</h3><p>One domain, 200+ schools, since 2022, and I still answer 10+ requests a week. In training, we work out <mark class="hl">how to teach with a tool</mark>, not where its buttons are.</p><p class="proof">Domain administrator, Ulsan Metropolitan Office of Education · train-the-trainer programs for KEDI and EBS · teacher trainings almost every weekend</p></li>
+    <li><h3>I ship and operate real software</h3><p>More than a dozen live services run on two school workstations. GPU model serving, a gateway with guardrails and RAG, sandboxed grading and live video are all my own work, and when one goes down, I fix it.</p><p class="proof">60 students and 10 AI users at once: 0 of 1,733 requests failed · 130+ automated tests on PixelPlaza · 119 of 120 apps built in my evaluation of the AI app builder</p></li>
+    <li><h3>I decide on evidence and report the misses</h3><p>I turned down a model that ran 2.75× faster because my benchmark showed it broke slide generation. Inconvenient numbers stay public too: my homepage lists the 0.5–2 s my tunnels add to each request.</p><p class="proof">AI-written Pico code that runs: 15 → 30 of 30 after adding a virtual-board check</p></li>
+    <li><h3>I have made the data decisions with real students</h3><p>Who gets AI, with which limits, reviewed by whom: I set those rules for real students. Questions are answered on school hardware, not by an outside AI company. For a public corporation, I scoped a vision system with the CEO and built it inside their air-gapped network.</p><p class="proof">Still in use at Ulsan Facilities Management Corp. · the usage dashboard hides any group under 10 people</p></li>
+    <li><h3>I can explain it to whoever has to say yes</h3><p>A live local-LLM demo won funding from the regional education office for two GPU workstations and about 20 Jetson Orin Nanos. I teach teenagers, teachers and retirees, and advise national agencies.</p><p class="proof">99% satisfaction in a public AI course · advisor to KICE, KERIS, KEDI, EBS, KOFAC and the Ministry of Education · Korean native, English professional working</p></li>
+  </ul>
+</section>
+
+<section id="experience" class="block">
+  <h2><span class="num">02</span>Experience</h2>
+  <p class="lead">Teaching is the day job. The rest grew out of it: running the district platform, building the systems my classes needed, and advising national agencies on how schools should use AI.</p>
+  <ul class="photo-strip">
+    <li><img src="/media/teaching-physical-computing.webp" width="720" height="541" loading="lazy" decoding="async" alt="I am standing at the front of a computer lab holding up a small circuit board, with a watering-system project on the screen behind me."><span>Teaching physical computing with a Raspberry Pi Pico. Photo: Ulsan Metropolitan Office of Education.</span></li>
+    <li><img src="/media/hero-deck/04.webp" width="700" height="525" loading="lazy" decoding="async" alt="At our booth with the student club. I am on the right in a beige shirt. Student faces are blurred."><span>Running an AI booth at the Ulsan Future Education Fair with my student club.</span></li>
+    <li><img src="/media/hero-deck/08.webp" width="1100" height="825" loading="lazy" decoding="async" alt="A student points to a projected poster while presenting research to classmates. Faces and names are blurred."><span>Our AI research fair: 30 teams and 65 students in 2026.</span></li>
+  </ul>
+  <ol class="xp">
+    <li>
+      <time>Sep 2020 – present</time>
+      <div>
+        <h3>Informatics Teacher</h3>
+        <p class="org">Haksung High School (current) · Ulsan Girls' High School · Ulsan, Korea</p>
+        <ul class="dd-list">
+          <li>Put each system I build in front of about 500 students a year and treat every class as a live beta: collect what fails, fix it and redeploy next term. Students rate lessons 4.89 out of 5 on average.</li>
+          <li>Won funding from the regional education office with a live local-LLM demo: two GPU workstations, about 20 Jetson Orin Nanos, a Mac Studio and a MacBook. Set them up and secured them myself.</li>
+          <li>Built and operate Sinabro AI and the other services on those machines, more than a dozen in all, used every week.</li>
+          <li>Changed how students meet AI: they build models, test them and review them for ethics, in lessons designed to cut cognitive offloading.</li>
+          <li>Students choosing Informatics as an elective rose from <b>68 to 198</b> between the first survey and final enrollment after my Grade 10 class; about 130 changed their intended major or career path.</li>
+          <li>Coached student teams to the Excellence Award at the Korea SW Convergence Hackathon three years running (2023, 2024, 2025), each with the Mayor's Award and a KRW 3M prize.</li>
+          <li>Run joint inter-school courses across Ulsan: seven since 2023, including Information Science, Data Science and Machine Learning, and Software and Life.</li>
+          <li>Took projects past the textbook: a 150+ hour after-school autonomous robot (Raspberry Pi, Jetson, LiDAR, auto-charging), a stratospheric radiosonde (Pico payload, Raspberry Pi ground station), and a 2026 AI research fair with 30 teams and 65 students.</li>
+        </ul>
+      </div>
+    </li>
+    <li>
+      <time>2022 – present</time>
+      <div>
+        <h3>Google Workspace Domain Administrator</h3>
+        <p class="org">Ulsan Metropolitan Office of Education</p>
+        <ul class="dd-list">
+          <li>Rolled Google Workspace out to <b>200+ schools</b> across Ulsan: domain setup, API quotas, security and data-compliance settings, and hands-on trainings on teaching methods and platform use.</li>
+          <li>Handle 10+ support requests a week on accounts and classroom use.</li>
+        </ul>
+      </div>
+    </li>
+    <li>
+      <time>2023 – present</time>
+      <div>
+        <h3>National AI Education Advisor &amp; Author (commissioned)</h3>
+        <p class="org">KICE · KERIS · KEDI · EBS · KOFAC · Ministry of Education</p>
+        <ul class="dd-list">
+          <li>Advise on why schools need their own AI systems and how to run local and Korean AI models safely. Proposed GPU budgets for schools, regional computing-education hubs and adding Informatics to university recommended courses.</li>
+          <li>Run train-the-trainer programs for KEDI and EBS (ChatGPT, Gemini API, Firebase, Colab GPUs). EBS Informatics lecturer and member of the Ministry of Education Informatics Class Improvement Team (2025).</li>
+          <li>Treat most talks as consulting: a school or agency brings a lesson or operational problem, and I show how to solve it with AI quickly and safely.</li>
+          <li>Write AI curricula, textbooks and the AI competency framework for informatics teachers.</li>
+        </ul>
+      </div>
+    </li>
+    <li>
+      <time>Jan 2025 – present</time>
+      <div>
+        <h3>Edge AI Advisor (commissioned)</h3>
+        <p class="org">Ulsan Facilities Management Corp.</p>
+        <ul class="dd-list">
+          <li>Scoped the system directly with the CEO and strategic planning team, then built it: YOLOv11 on NVIDIA Jetson inside the client's air-gapped on-premises network, with 3 students over 90 hours. Still in use today.</li>
+        </ul>
+      </div>
+    </li>
+    <li>
+      <time>Nov 2026</time>
+      <div>
+        <h3>Teacher AI Hackathon: built and ran the platform</h3>
+        <p class="org">Two online days and a 2-day overnight event · 40 teachers</p>
+        <ul class="dd-list">
+          <li>Teachers in 7 teams turned their own class and admin problems into web apps with AI. All 7 teams finished, building 32 apps. Operations report (Korean): <a href="https://cmhong95.com/reports/hackathon-2026-retrospective.html">AI hackathon operations &amp; classroom report</a>.</li>
+        </ul>
+      </div>
+    </li>
+    <li>
+      <time>Oct 2026</time>
+      <div>
+        <h3>AI Tutor Curriculum Committee Member</h3>
+        <p class="org">Yeungjin Cyber University</p>
+      </div>
+    </li>
+    <li>
+      <time>Mar 2018 – Jun 2020</time>
+      <div>
+        <h3>Communications Officer (1st Lieutenant)</h3>
+        <p class="org">Republic of Korea Army</p>
+        <ul class="dd-list">
+          <li>Signal officer in an artillery battalion: kept communications running in high-pressure situations, built tactical communication networks, and taught communications to soldiers from other branches.</li>
+          <li>Five commendations, including one for excellence from the Commandant of the ROK Army Information and Communication School and one from the Division Commander.</li>
+        </ul>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section id="adopt" class="block">
+  <h2><span class="num">03</span>How to adopt what I built</h2>
+  <p class="lead">Everything here started in my own classes. Pick the level that fits. The apps are in Korean today.</p>
+  <ol class="adopt-steps">
+    <li><b>Try it today</b><p>Nothing to install. Cyber Life needs no login. Sinabro AI gives three questions without logging in. Data Lab's tutorials and datasets are open. Pico IDE runs in the browser with a virtual Pico.</p></li>
+    <li><b>Pilot with one class</b><p>Two to four weeks on my servers. A teacher signs up, I approve the account, and students join by code or invite link. Data Explorer Cards and Data Lab work this way today, and I can open a PixelPlaza room for you. These run on school machines, so talk to me before bringing a whole school.</p></li>
+    <li><b>Run it yourself</b><p>Sinabro AI and the local models run on a GPU workstation you own. There is no public install package yet, so I set it up with your team: hardware size, accounts and data rules, the tunnel, a benchmark on your own tasks, and teacher training. The basic steps and risks are <a href="/?lang=en#infra">on my home page</a>.</p></li>
+  </ol>
+  <div class="adopt-table-wrap" tabindex="0" role="region" aria-label="What each system needs">
+  <table class="adopt-table">
+    <thead><tr><th scope="col">System</th><th scope="col">For</th><th scope="col">To start</th><th scope="col">Where the data lives</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Sinabro AI</th><td>Students, teachers</td><td>Three questions without login, then a school Google account and an invite code</td><td>School server. Only questions that need fresh information send search words to an outside search service</td></tr>
+      <tr><th scope="row">Pico IDE</th><td>Physical-computing classes</td><td>Open it in a browser. Use a Raspberry Pi Pico or the virtual one</td><td>Interface on Firebase; AI requests go to the school GPU</td></tr>
+      <tr><th scope="row">Sinabro Judge</th><td>Python classes</td><td>Problems are open; submitting needs a login code from the teacher</td><td>School server</td></tr>
+      <tr><th scope="row">Sinabro Data Lab</th><td>Data-science classes</td><td>Browse openly; Google sign-in to compute. Teachers create a class after approval and invite students with a code</td><td>School server</td></tr>
+      <tr><th scope="row">Data Explorer Cards</th><td>Data-science review</td><td>Google sign-up; the teacher view opens after approval</td><td>Firebase</td></tr>
+      <tr><th scope="row">PixelPlaza</th><td>Meetings, training</td><td>I open a room; people join by invite link with Google sign-in, or with a nickname if the room allows guests</td><td>School server</td></tr>
+      <tr><th scope="row">Cyber Life</th><td>Anyone</td><td>Open the link, no login</td><td>Stays in the browser</td></tr>
+      <tr><th scope="row">Teacher hackathon platform</th><td>Teacher training events</td><td>Run it with me. First event held in November 2026 (40 teachers)</td><td>School server</td></tr>
+      <tr><th scope="row">School usage dashboard</th><td>Education offices</td><td>Open demo on synthetic data</td><td>Self-hosted; IDs pseudonymized</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section id="cases" class="block">
+  <h2><span class="num">04</span>Case studies</h2>
+  <p class="lead">Each one: the problem, what I did, what changed, and what carries over to any platform.</p>
+
+<article class="study" id="case-a">
+    <p class="study-tag">A · Ulsan Metropolitan Office of Education · 2022–</p>
+    <h3>Rolling out one platform to 200+ schools</h3>
+    <dl class="pars">
+      <div><dt>Problem</dt><dd>Get 200+ Ulsan schools onto one platform on one domain, with accounts, security and data rules, and training in place.</dd></div>
+      <div><dt>Approach</dt><dd>Set up the domain, API quotas, and security and data-compliance settings. Ran hands-on trainings on teaching with the tool, not just clicking through it. Kept a support line open: <b>10+ requests a week</b>.</dd></div>
+      <div><dt>Result</dt><dd><b>200+ schools</b> on one platform since 2022, still supported every week.</dd></div>
+      <div class="carry"><dt>On any platform</dt><dd>Same order: readiness and data protection first, a champion in each school, examples tied to real lessons, a usage review every term.</dd></div>
+    </dl>
+  </article>
+
+  <article class="study" id="case-b">
+    <p class="study-tag">B · Sinabro AI · Haksung High School</p>
+    <h3>AI for about 500 students a year, answered on school hardware</h3>
+    <div class="study-body">
+      <dl class="pars two">
+        <div><dt>Problem</dt><dd>Students needed AI, and I did not want their questions going to outside AI companies.</dd></div>
+        <div><dt>Approach</dt><dd><ul class="dd-list">
+          <li>Won funding with a live local-LLM demo to the regional education office: two GPU workstations, about 20 Jetson Orin Nanos, a Mac Studio and a MacBook.</li>
+          <li>Built Sinabro AI: a FastAPI gateway on vLLM with sign-up, usage limits, guardrails, RAG and a teacher review console.</li>
+          <li>Chose models on a benchmark of real student tasks: run code, make slides, refuse to invent facts. I turned down one that ran 2.75× faster because it broke slide generation.</li>
+          <li data-note="audit-intro-2026-11-10">Every change to chat answers re-runs a quality gate on the real model before it goes live: 28 questions (about 5 minutes), or 126 for larger changes. One regression in safety or leaked instructions fails it.</li>
+        </ul></dd></div>
+        <div><dt>Result</dt><dd>In November 2026 tests, the faster model (56 tokens/s) fell for <b>4 of 9</b> made-up-fact traps and the slower one (18 tokens/s) for <b>1 of 9</b>. So answers that must be right stay on the slower model and code drafts go to the faster one. A November 2026 change that plans the angles of a comparison question and searches more widely when needed raised average answer length from <b>557 to about 2,000 characters</b> and passed the gate; the cost is time, a median of 18 s → 61 s, so each account gets 30 deep answers a day. In December 2026 the tutor was right on <b>80.9%</b> of 194 Korean literature and history fact questions. New instructions, reasoning turned on and a different model all left it between 80% and 85%, so the cause was missing knowledge, not the instructions. A Korean Wikipedia lookup with source links for fact questions took the same set to <b>95.0%</b> (three runs before, three after); the median answer slowed from about 2.1 s to 3.0 s.</dd></div>
+        <div><dt>What I did not ship</dt><dd>A newer model scored 99.5% on those fact questions with no instructions (the current one: 83.5%), but produced no pages at all in my lesson maker. It could not match the tool-call format, so I changed my code to take its answers as JSON. Then I ran both models three times on the same textbook chapters and had other AI judges grade the output against the source with model names hidden: check questions usable as written were <b>28 of 41</b> against <b>8 of 27</b>, before the post-processing step that deletes malformed questions. The judges were AI and graded once, so I will measure more before changing the production model.</dd></div>
+        <div class="carry"><dt>On any platform</dt><dd>Any AI tool in a school raises the same questions: who gets it, with which limits, reviewed by whom. I already answer those for real students.</dd></div>
+      </dl>
+      <figure>
+        <a href="https://school-ai.cmhong95.com/" rel="noopener"><img src="/media/school-ai.jpg" alt="Sinabro AI sign-in screen (Korean): sign in with a school Google account and an invite code" loading="lazy" width="1280" height="760"></a>
+        <figcaption>Sinabro AI sign-in screen (Korean).</figcaption>
+      </figure>
+    </div>
+  </article>
+
+  <article class="study" id="case-c">
+    <p class="study-tag">C · Data Explorer Cards and PyCode Racer · 2026</p>
+    <h3>Using usage data to decide what to teach next</h3>
+    <div class="study-body">
+      <dl class="pars two">
+        <div><dt>Problem</dt><dd>A review app is only useful if you can see where students struggle.</dd></div>
+        <div><dt>Approach</dt><dd>Built Data Explorer Cards (266 concept cards, quizzes, rubric-scored written answers) and PyCode Racer (39 code missions and a self-assessment), each with a teacher view. Answers and scores are computed on the server.</dd></div>
+        <div><dt>Result</dt><dd><ul class="dd-list">
+          <li>Data Explorer Cards: <b>109 students, 24,008 answers</b> by October 2026. The teacher view surfaces the weakest concepts (histogram/box plot 57%, descriptive statistics 64%) and pushes them to every student's home screen as “today's problems”.</li>
+          <li>PyCode Racer, spring 2026: 145 sign-ups, 108 practised; <b>47 of 60</b> who took the self-assessment had deep learning flagged as weak, and the app recommends missions for it.</li>
+        </ul></dd></div>
+        <div class="carry"><dt>On any platform</dt><dd>Usage reports can be read the same way everywhere: find who stopped, find which task, retrain on that task. The usage dashboard below does this on synthetic data.</dd></div>
+      </dl>
+      <figure>
+        <a href="https://data-cards-exam.web.app/" rel="noopener"><img src="/media/data-cards.jpg" alt="Data Explorer Cards teacher view: 109 students, 24,008 answers, 266 concept cards, 256 written answers, and the 5 concepts with the lowest accuracy" loading="lazy" width="1280" height="760"></a>
+        <figcaption>Data Explorer Cards teacher view (Korean), October 2026.</figcaption>
+      </figure>
+    </div>
+  </article>
+
+  <article class="study" id="case-d" data-note="audit-intro-2026-11-10">
+    <p class="study-tag">D · Teacher hackathon platform · 2026</p>
+    <h3>An AI app builder, measured before 40 teachers use it</h3>
+    <div class="study-body">
+      <dl class="pars two">
+        <div><dt>Problem</dt><dd>At a problem-solving hackathon, 40 teachers who do not code need to turn a class or admin problem into a working tool in a few days.</dd></div>
+        <div><dt>Approach</dt><dd>Built a platform where a teacher describes the tool in plain Korean; the AI builds a web app, opens it in a browser, tries each feature and says what it could not verify. Before the event I had it build about 100 different apps with the real AI, fixed the nine problems that showed up in the platform itself (not in the apps), then re-ran the evaluation with <b>120 apps</b>.</dd></div>
+        <div><dt>Result</dt><dd><b>119 of 120</b> apps were built (median 145 s), up from 95 of 99 in the first round; 21 of 23 change requests written the way a teacher would say them were applied. With 40 simulated users building at once, all 8 teams finished and no request failed, usage-limit notices aside. Across 209 routes called as five kinds of user, no route exposed another team's private data. The automatic check still reaches no conclusion for 68% of apps, and says so.</dd></div>
+        <div class="carry"><dt>On any platform</dt><dd>Same release discipline everywhere: fix on a copy, re-run the same tests, verify file hashes before applying, roll back automatically if the health check fails, keep one undo command per change, and freeze changes around the event.</dd></div>
+      </dl>
+      <figure>
+        <a href="https://hackathon.cmhong95.com/" rel="noopener"><img src="/media/hackathon-2026-11.jpg" alt="Teacher hackathon studio (Korean UI): above the chat on the left, the steps design (done, 9 s) → coding (done, 18 s) → check (pressing each button) → repair; on the right, a preview of the seat-shuffle app built from a teacher's request" loading="lazy" width="1280" height="760"></a>
+        <figcaption>The studio while it checks a new app (Korean), November 2026.</figcaption>
+      </figure>
+    </div>
+  </article>
+</section>
+
+<section id="playbook" class="block">
+  <h2><span class="num">05</span>Adoption playbook</h2>
+  <p class="lead">Five steps I already follow for Google Workspace and my classroom systems. The order does not depend on the platform.</p>
+  <ol class="flow flow5">
+    <li><b>Why first</b><span>Find the three tasks teachers and staff spend the most time on.</span></li>
+    <li><b>Get ready</b><span>Decide accounts, permissions, data protection and age policy before anyone logs in.</span></li>
+    <li><b>Pilot with champions</b><span>One grade or one department, real work, 2–4 weeks.</span></li>
+    <li><b>Train at scale</b><span>Train the trainers → a champion in each school → weekend and online clinics, with a support line that stays open.</span></li>
+    <li><b>Measure and redeploy</b><span>Review usage and results every term; fix what failed and redeploy next term.</span></li>
+  </ol>
+  <p class="source">Where it comes from: the Google Workspace rollout (200+ schools), train-the-trainer programs for KEDI and EBS, weekend teacher trainings, and every class system I run, which I fix and redeploy each term.</p>
+</section>
+
+<section id="demos" class="block">
+  <h2><span class="num">06</span>Live demos</h2>
+  <p class="lead">Running now unless marked. Each card says what to look at. The apps are in Korean.</p>
+  <ul class="demos">
+    <li>
+      <a class="shot" href="https://school-ai.cmhong95.com/" rel="noopener"><img src="/media/school-ai-2026-11.jpg" alt="Sinabro AI home screen (Korean): the headline “ask together, understand for yourself” and a note that answers come from the school server and only search keywords go to an outside search service" loading="lazy" width="1280" height="760"></a>
+      <h3>Sinabro AI</h3>
+      <a class="url" href="https://school-ai.cmhong95.com/" rel="noopener">school-ai.cmhong95.com ↗</a>
+      <p>AI tutor that answers on school hardware: sign-up, usage limits, guardrails, RAG and a teacher review console, served from the school's own server.</p>
+      <p class="live-usage" data-sinabro-stats hidden><span class="lu-dot" aria-hidden="true"></span><b data-k="q">0</b> questions answered so far · about <b data-k="e">0 Wh</b> of electricity <small><span data-k="since"></span> · <span data-k="asof"></span><span data-k="scope" hidden> · incl. the hackathon platform</span></small></p>
+      <p class="look"><b>Look at:</b> three questions you can ask without logging in.</p>
+    </li>
+    <li>
+      <a class="shot" href="https://hackathon.cmhong95.com/" rel="noopener"><img src="/media/hackathon-2026-11.jpg" alt="Teacher hackathon studio (Korean UI): above the chat on the left, the steps design (done, 9 s) → coding (done, 18 s) → check (pressing each button) → repair; on the right, a preview of the seat-shuffle app built from a teacher's request" loading="lazy" width="1280" height="760"></a>
+      <h3>Teacher hackathon platform</h3>
+      <a class="url" href="https://hackathon.cmhong95.com/" rel="noopener">hackathon.cmhong95.com ↗</a>
+      <p>Teachers describe the tool they need in plain Korean. The platform writes the app, opens it in a browser to check its features, and says what it could not verify. It also runs worksheets, team workspaces and an AI help desk. In my evaluation it built 119 of 120 different apps (median 145 s). The first event (40 teachers, 24–28 November 2026) is over; AI features are now off and the site is kept as an archive. <a href="https://cmhong95.com/reports/hackathon-2026-retrospective.html">Operations report (Korean)</a></p>
+      <p class="look"><b>Look at:</b> the landing page and the operations report. The archive opens only for participant accounts.</p>
+    </li>
+    <li>
+      <a class="shot" href="https://conference.cmhong95.com/" rel="noopener"><img src="/media/pixelplaza-2026-11.jpg" alt="PixelPlaza central square (Korean UI): five pixel avatars with made-up names around the fountain, notice and idea boards at the top, the party garden on the left, and a toolbar (mic, camera, screen share, emotes, boards, files) with a minimap at the bottom" loading="lazy" width="1280" height="760"></a>
+      <h3>PixelPlaza</h3>
+      <a class="url" href="https://conference.cmhong95.com/" rel="noopener">conference.cmhong95.com ↗</a>
+      <p>Game-like 2D space for meetings and training: selfie to pixel avatar with a vision-language model on the school AI server, proximity video (WebRTC), Padlet-style boards, polls, attendance CSV and host tools, plus host-run OX quizzes and a daily treasure hunt. 130+ automated tests.</p>
+      <p class="look"><b>Look at:</b> how a training session would run in it. Ask me for a room link.</p>
+    </li>
+    <li>
+      <video class="demo-video" controls muted playsinline preload="none" poster="/media/demo/pico-demo-poster.jpg" width="1280" height="800" aria-label="Screen recording of Sinabro PICO: code shown as text and as blocks, then run on a virtual Pico whose on-board LED blinks while the output streams in. English captions."><source src="/media/demo/pico-demo.mp4" type="video/mp4"></video>
+      <p class="demo-video-note">23-second screen recording with English captions, made on the public site without signing in (Dec 2026).</p>
+      <h3>Pico IDE</h3>
+      <a class="url" href="https://pico.cmhong95.com/" rel="noopener">pico.cmhong95.com ↗</a>
+      <p>Browser IDE for Raspberry Pi Pico: blocks and code, a virtual board, an AI studio for image, pose, sound and text models, sensor logging and export of trained models to the board. Code the AI writes runs on a virtual Pico first; on a 30-task benchmark, runnable answers went from 15 to 30.</p>
+      <p class="look"><b>Look at:</b> wire up parts on the virtual Pico and run them with no hardware.</p>
+    </li>
+    <li>
+      <video class="demo-video" controls muted playsinline preload="none" poster="/media/demo/lesson-demo-poster.jpg" width="1280" height="800" aria-label="Screen recording of the interactive lesson maker's public sample: textbook text with an underlined term and its gloss, a side button that opens a comparison table, a graphic page, and a matching question with its answers shown. English captions."><source src="/media/demo/lesson-demo.mp4" type="video/mp4"></video>
+      <p class="demo-video-note">32-second screen recording with English captions, made on the public sample without signing in (Dec 2026).</p>
+      <h3>Interactive lesson maker</h3>
+      <a class="url" href="https://lesson.cmhong95.com/claude/" rel="noopener">lesson.cmhong95.com/claude ↗</a>
+      <p>Turns a textbook PDF into interactive lesson pages. The textbook text is never changed: each post-processing step compares it with the original character by character and drops anything that differs. Around the text it adds glosses for hard terms, a diagram for each paragraph, graphic pages and check questions.</p>
+      <p class="look"><b>Look at:</b> the public sample deck. Making a new deck needs a teacher account.</p>
+    </li>
+    <li>
+      <a class="shot" href="https://data.cmhong95.com/" rel="noopener"><img src="/media/data-lab-2026-11.jpg" alt="Sinabro Data Lab workspace (Korean UI): the widget box on the left, an analysis flow joined with lines in the middle, settings on the right" loading="lazy" width="1280" height="760"></a>
+      <h3>Sinabro Data Lab</h3>
+      <a class="url" href="https://data.cmhong95.com/" rel="noopener">data.cmhong95.com ↗</a>
+      <p>Orange3-style visual data analysis in the browser: connect widgets and export the flow as Python or Jupyter code. 119 widgets, 57 datasets and 30 curriculum-aligned tutorials. Teachers create a class, invite students with a code and follow their progress. In a load test with 60 students and 10 AI users at once, 0 of 1,733 requests failed.</p>
+      <p class="look"><b>Look at:</b> the tutorials and the dataset gallery (no login needed).</p>
+    </li>
+    <li>
+      <a class="shot" href="https://data-cards-exam.web.app/" rel="noopener"><img src="/media/data-cards.jpg" alt="Data Explorer Cards teacher view: 109 students, 24,008 answers, 266 concept cards, 256 written answers, and the 5 concepts with the lowest accuracy" loading="lazy" width="1280" height="760"></a>
+      <h3>Data Explorer Cards</h3>
+      <a class="url" href="https://data-cards-exam.web.app/" rel="noopener">data-cards-exam.web.app ↗</a>
+      <p>Concept review app for Year 2 Data Science: 266 cards in 7 areas, mastery levels, ten rubric-scored written questions. Open to other schools: sign up as a teacher or a student, and teacher accounts are approved by the admin.</p>
+      <p class="look"><b>Look at:</b> the student flow (flip, recall, quiz). Case C shows the teacher view.</p>
+    </li>
+    <li>
+      <a class="shot" href="https://adoption.cmhong95.com/" rel="noopener"><img src="/media/adoption-2026-11.jpg" alt="School usage dashboard, synthetic-data demo (Korean UI): a banner saying the data is synthetic, figures such as 5,570 licensed users, 43.8% active and 18.0% habitual, the adoption funnel, and school status (leading, growing, stalled, not started, hidden) with a table by school level" loading="lazy" width="1280" height="760"></a>
+      <h3>School usage dashboard</h3>
+      <a class="url" href="https://adoption.cmhong95.com/" rel="noopener">adoption.cmhong95.com ↗</a>
+      <p>Turns usage reports into school-level numbers: active and habitual use per school, with IDs pseudonymized and any group under 10 people hidden. It serves a dashboard, a printable Korean report and a read-only API, with an assistant agent package validated offline. The demo runs on synthetic data. 129 automated tests.</p>
+      <p class="look"><b>Look at:</b> each school's status (not started, stalled, growing, leading) and the suggested next action.</p>
+    </li>
+    <li>
+      <a class="shot" href="https://cyberlife.cmhong95.com/" rel="noopener"><img src="/media/cyberlife-2026-11.jpg" alt="Cyber Life incident (Korean UI): a phone receives a text about a littering fine with a suspicious link, and three choices below: pay through the link, check on the official government site, or tap the appeal link" loading="lazy" width="1280" height="760"></a>
+      <h3>Cyber Life game</h3>
+      <a class="url" href="https://cyberlife.cmhong95.com/" rel="noopener">cyberlife.cmhong95.com ↗</a>
+      <p>Security game: live one life from middle school to old age and meet real-world scams and hacks first. 90 incidents, 35 real 2024–2026 cases, 60 achievements and a daily "real or fake?" text quiz. No login.</p>
+      <p class="look"><b>Look at:</b> one short career (about 10 incidents) and the ending screen.</p>
+    </li>
+    <li>
+      <a class="shot" href="https://festa.cmhong95.com/" rel="noopener"><img src="/media/festa-2026-11.jpg" alt="Festival live app, audience view (Korean UI): the first step of the 18-question profile test, where you type a nickname and pick one of six mascot characters" loading="lazy" width="1280" height="760"></a>
+      <h3>Festival live app</h3>
+      <a class="url" href="https://festa.cmhong95.com/" rel="noopener">festa.cmhong95.com ↗</a>
+      <p>Stage app for the 2026 Ulsan Science·Math·Informatics Festival opening, where I gave the opening talk: an 18-question QR survey, 8 profiles, live tallies, polls and a 60-second AI quiz. Built for 300 people at once.</p>
+      <p class="look"><b>Look at:</b> a live-audience tool of the kind a large training day needs.</p>
+    </li>
+  </ul>
+  <p class="source">Also running: <a href="https://ai-fundamental-e3ebd.web.app/" rel="noopener">PyCode Racer</a> (39 code missions for the AI Foundations course) and <a href="https://judge.cmhong95.com/" rel="noopener">Sinabro Judge</a> (200 Python problems mapped to Korea's 2022 curriculum, with sandboxed grading). Details are on the <a href="/#work" hreflang="ko">Korean page</a>.</p>
+</section>
+
+<section id="credentials" class="block">
+  <h2><span class="num">07</span>Credentials and skills</h2>
+  <div class="creds">
+    <div>
+      <h3>Awards &amp; certifications</h3>
+      <ul class="plain">
+        <li>Minister of Education Commendation for informatics and AI education (2025)</li>
+        <li>Korea Informatics Education Award, Minister of Education (2023), one of 10 teachers nationwide</li>
+        <li>Minister of Science and ICT Commendation (2024)</li>
+        <li>Google Certified Trainer</li>
+        <li>AI Master Teacher (Ministry of Education AIEDAP, 2022)</li>
+        <li>Classroom Revolution Leading Teacher (Ministry of Education, 2024)</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Training &amp; talks</h3>
+      <ul class="plain">
+        <li>Main topics: generative AI in class, AI-integrated instruction, Computer Vision, Physical AI, Digital Transformation, physical computing, running a school AI server</li>
+        <li>Teacher trainings almost every weekend: ChatGPT and Gemini, AI data analysis, assessment, security</li>
+        <li>Teacher AI hackathon: built and ran the platform and taught (Nov 2026; 40 teachers, all 7 teams finished)</li>
+        <li>Lecturer, AIEDAP new-teacher training (Nov 2026; 6 hours, 28 new teachers)</li>
+        <li>Ulsan student hackathons (2021–; about 100 students a year, 500+ total)</li>
+        <li>Jung-gu, Ulsan public AI course (2024, 2025; about 100 adults and seniors a year, 99% satisfaction)</li>
+        <li>Startup AI Camp, Pusan National University and Busan National University of Education (Jul 2026; 2 days, 30 university students)</li>
+        <li>Opening talk and Informatics booth, 2026 Ulsan Science·Math·Informatics Festival</li>
+        <li>Panelist, EdTech Asia 2024, Singapore (AI-in-education roundtable hosted by Digital Chosun)</li>
+        <li>Lecturer, Gyeongbuk Office of Education training on AI and data-science project lessons (Jul 2026; 23 elementary and secondary teachers) and its train-the-trainer program on AI and digital teaching (May 2026)</li>
+        <li>Lecturer, 2026 summer first-grade teacher certification course, Informatics (Jul 2026; AI projects with deep learning and the Gemini API; data science and ML projects)</li>
+        <li>Data-analysis workshop, Gyeongbuk Institute for Educational Training (Sep 2026; 3 hours); data science for informatics teachers, Busan (Aug 2026; 20 teachers, 14 sessions)</li>
+        <li>School and district teacher trainings in 2026 at more than a dozen schools in Ulsan, Busan, Gyeongnam, Gyeongbuk and Jeonju</li>
+        <li>Partner school for the Ministry of Education AIEDAP program, Gyeongnam region (May–Nov 2026; 20+ teachers), and a regional talk on its AI-integrated lessons</li>
+        <li>On-site school consulting: KOFAC program, coordination and Digital Transformation talks (2024); 5 middle schools, self-assessment analysis, generative-AI lesson and assessment trainings, follow-up interviews (Feb 2026)</li>
+        <li>Student talks: gifted-math program, Seobu Gifted Education Center (Nov 2026); Jetson self-driving class, Maewon High School (Oct 2026; 6 hours)</li>
+        <li>Earlier: AI digital textbook trainings in Ulsan, Busan and Gyeongbuk (2024–); Google Korea · JA Korea Level Up! SWAI and Gemini Academy trainer (2023–); KOFAC teacher network and SW/AI teacher trainings (2023–); Samsung Junior SW Academy teacher training (Samsung SDS, 2022–2023); Gyeonggi, Jeonbuk and Daegu offices of education (2022–2023); Google for Education Teaching Theatre, Glocal Future Education Expo (2024)</li>
+        <li>Secretary General, Ulsan Informatics Education Research Society (2026–); ran a Ministry of Education AI Education Leading School (2021–2023)</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Writing</h3>
+      <ul class="plain">
+        <li>Co-author, <span lang="ko">『교실 속 새로운 친구, 제미나이』</span> (“A new friend in the classroom, Gemini”), Google Korea, 2024</li>
+        <li>Middle-school Informatics textbook and digital textbook (2022 curriculum)</li>
+        <li>Ulsan teacher-training AI textbook (Ch. 1–6)</li>
+        <li>National AI Foundations content, Unit II, and two vocational AI textbooks (in progress; Pakmungak: multimodal AI and AI project units)</li>
+        <li>KERIS 2026 teacher-training textbook, advanced high-school track: 2 units (search and reasoning; neural networks and deep learning)</li>
+        <li>Gyeongbuk Office of Education AI and digital training textbook: unit on AI and digital teaching in practice (2026)</li>
+        <li>Content expert, digital-tutor training materials: Raspberry Pi Pico lab (2026); KOFAC AI education content (2021–)</li>
+      </ul>
+    </div>
+  </div>
+  <dl class="skills">
+    <div><dt>Platforms</dt><dd>Google Workspace (domain admin), Microsoft 365, Teams and OneNote (in use at school), Google Apps Script, Firebase, Colab</dd></div>
+    <div><dt>AI</dt><dd>Local LLM serving (vLLM, MLX), RAG, guardrails and data governance, evaluation, Gemini API, TensorFlow.js</dd></div>
+    <div><dt>Build</dt><dd>Python, FastAPI, JavaScript and Node.js, MicroPython, Pandas, Docker, Cloudflare Tunnel</dd></div>
+    <div><dt>Hardware &amp; edge AI</dt><dd>Raspberry Pi Pico, NVIDIA Jetson, YOLO, TensorRT, Isaac Lab</dd></div>
+    <div><dt>Languages</dt><dd>Korean (native), English (professional working)</dd></div>
+  </dl>
+</section>
+
+<section id="contact" class="block contact">
+  <h2><span class="num">08</span>Contact</h2>
+  <p class="contact-lead">For school AI projects, platform adoption, technical training or customer-facing education roles, email is the fastest way to reach me.</p>
+  <div class="cta">
+    <a class="btn primary" href="https://cmhong95.com/">cmhong95.com</a>
+    <a class="btn" href="https://cmhong95.com/en/resume.html">One-page résumé</a>
+    <a class="btn" href="https://www.linkedin.com/in/infochangmin" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/InfoChangmin" rel="noopener">GitHub</a>
+    <a class="btn" href="https://www.youtube.com/@hongs_infoclass" rel="noopener">YouTube</a>
+  </div>
+  <p class="contact-note">GitHub holds my public lecture code: YOLOv11 on Jetson Orin Nano, physical computing with Python, and Gemini Live examples. The school services are installed together with each school, so their code is not in public repositories.</p>
+  <p>Ulsan, Korea (KST, UTC+9) · Korean native, English professional working</p>
+</section>
+
+</main>
+
+<footer>
+  <p class="fine">© 2026 Changmin Hong · <a href="/" hreflang="ko" lang="ko">한국어 소개 페이지</a> · <a href="https://cmhong95.com/blog/">Blog (Korean)</a> · <a href="https://cmhong95.com/privacy.html">Privacy policy (Korean)</a></p>
+</footer>
+
+</body>
+</html>

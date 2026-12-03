@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="홍창민 로고">
+  <rect width="512" height="512" rx="112" fill="#D95F00"/>
+  <!-- H: 두 기둥 + 가운데 회로선 -->
+  <rect x="132" y="120" width="56" height="272" rx="18" fill="#FFF8F0"/>
+  <rect x="324" y="120" width="56" height="272" rx="18" fill="#FFF8F0"/>
+  <path d="M188 256 H244 L268 228 L292 284 L324 256" fill="none" stroke="#FFF8F0" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 불꽃(spark) 점 -->
+  <circle cx="380" cy="120" r="30" fill="#2B1A0E"/>
+  <circle cx="380" cy="120" r="12" fill="#FFC56B"/>
+</svg>

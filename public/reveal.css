@@ -1,0 +1,12 @@
+/* cmhong95.com 공통 스크롤 효과(2026-11-18) — 첫 화면(home.css)과 같은 움직임. 상태 클래스는 /reveal.js가 붙인다.
+   스크립트가 없으면 모두 그대로 보이고, 자리는 움직이지 않으므로 목차·바로가기 위치도 그대로다. */
+.rv-below,.rv-above{opacity:0;pointer-events:none}
+.rv-below{transform:translate3d(0,36px,0)}
+.rv-above{transform:translate3d(0,-20px,0)}
+.rv-move{transition:opacity .85s cubic-bezier(.33,0,.2,1) var(--rv-d,0ms),transform 1.05s cubic-bezier(.16,1,.3,1) var(--rv-d,0ms)!important}
+.rv-move.rv-below,.rv-move.rv-above{transition:opacity .42s ease,transform .42s ease!important}
+.rv-below:focus-within,.rv-above:focus-within,.rv-below:target,.rv-above:target{opacity:1;transform:none;pointer-events:auto}
+@media (max-width:760px){.rv-below{transform:translate3d(0,24px,0)}.rv-above{transform:translate3d(0,-14px,0)}}
+/* 동작 줄이기 설정: 위치 이동 없이 투명도만 0.5초로(2026-11-18). 수업 도구함의 키트(모든 전환 1ms)보다 앞서도록 html 을 붙인다 */
+@media (prefers-reduced-motion:reduce){.rv-below,.rv-above{transform:none}html .rv-move,html .rv-move.rv-below,html .rv-move.rv-above{transition:opacity .5s ease var(--rv-d,0ms)!important}}
+@media print{.rv-below,.rv-above{opacity:1!important;transform:none!important}}
